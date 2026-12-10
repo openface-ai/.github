@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live OpenFace Hub & Archival Queue
+    url: https://openface.co
+    about: Browse verified archives, submit public Hugging Face repos, or configure a storage pledge.
+  - name: Report a Security Vulnerability (Private)
+    url: https://github.com/openface-ai/openface/security/advisories/new
+    about: Privately disclose security vulnerabilities via GitHub Security Advisories.
+  - name: License & Takedown Notices
+    url: https://openface.co/takedown.html
+    about: Submit copyright, licensing, or editorial index delisting requests for openface.co.

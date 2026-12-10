@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a bug in openface CLI, openface-seeder, openface-api, hfproxy, or openface.co.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - openface CLI (pull / serve / seed-hf-cache / index-hf / mirror-sync)
+        - openface-seeder (Docker or Native)
+        - openface-api / Web UI
+        - install.sh / Release Binaries
+        - Protocol / Spec v1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version & Environment
+      placeholder: e.g. openface 0.2.2, Ubuntu 24.04 linux/amd64 or macOS darwin/arm64
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Exact Command & Steps to Reproduce
+      placeholder: Paste the exact command run (redact any tokens or secrets).
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Actual Output / Logs vs Expected Behavior
+      render: shell
+    validations:
+      required: true

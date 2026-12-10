@@ -1,0 +1,5 @@
+# Organization-wide GitHub Sponsor button configuration for openface-ai
+# Uncomment github / open_collective once enabled on the openface-ai org:
+# github: openface-ai
+# open_collective: openface
+custom: ['https://openface.co/#contribute']

@@ -1,0 +1,47 @@
+name: Archive / Noah's Ark Request
+description: Propose a public open-weight model or dataset (or multi-TB subset) for permanent OpenFace archival.
+title: "[Archive]: "
+labels: ["archive-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a public, open-license model or dataset for Tier-0 / Tier-1 archival on `openface.co`.
+        For quick public repos under 250 GB, you can also submit directly via the **Archive** tab on [openface.co](https://openface.co).
+  - type: input
+    id: repo_id
+    attributes:
+      label: Hugging Face Repository ID or URL
+      placeholder: Qwen/Qwen3-0.6B-FP8 or HuggingFaceFW/fineweb-2
+    validations:
+      required: true
+  - type: dropdown
+    id: repo_type
+    attributes:
+      label: Asset Type
+      options:
+        - model
+        - dataset
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX)
+      placeholder: Apache-2.0, MIT, ODC-By, etc.
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Approximate Total Size
+      placeholder: e.g. 24 GB, 180 GB, or 2 TB (specify --include-prefix / --subset if >250 GB)
+    validations:
+      required: true
+  - type: textarea
+    id: subset_plan
+    attributes:
+      label: Subset / Partition Plan (if >250 GB) & Rationale
+      description: For multi-TB datasets, suggest logical prefixes/subsets (e.g. `data/eng_Latn/`). Explain why this release is important to preserve.
+    validations:
+      required: false

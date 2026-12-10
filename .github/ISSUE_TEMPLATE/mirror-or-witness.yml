@@ -1,0 +1,36 @@
+name: Mirror, Super-Seed, or Witness Operator
+description: Offer an independent OpenFace catalog mirror, academic/community super-seed node, or Ed25519 witness key.
+title: "[Infra]: "
+labels: ["infrastructure"]
+body:
+  - type: dropdown
+    id: role
+    attributes:
+      label: Contribution Type
+      options:
+        - Independent Catalog Mirror (domain / university / .onion)
+        - High-Bandwidth Super-Seed Node (1 Gbps+ / multi-TB)
+        - Ed25519 Cryptographic Witness Operator
+    validations:
+      required: true
+  - type: input
+    id: endpoint
+    attributes:
+      label: Public Mirror URL or Node Region
+      placeholder: e.g. https://mirror.example.edu or eu-central (10 Gbps, 20 TB)
+    validations:
+      required: true
+  - type: input
+    id: pubkey
+    attributes:
+      label: Ed25519 Public Witness Key (optional, hex only — NEVER share private keys)
+      placeholder: 64-character lowercase hex public key from `openface keygen`
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & Availability
+      placeholder: Share storage budget, bandwidth capacity, peering details, or any support needed.
+    validations:
+      required: false
